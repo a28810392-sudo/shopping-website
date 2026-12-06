@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAILY STORE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="#">DAILY STORE.</a>
+        <button id="cartButton">
+            購物車 (<span id="cartCount">0</span>)
+        </button>
+    </nav>
+</header>
+
+<section class="hero">
+    <p>DAILY LIFE COLLECTION</p>
+    <h1>Simple things,<br>Better life.</h1>
+    <p>挑選適合自己的日常生活用品</p>
+    <a href="#shop" class="shop-link">探索商品</a>
+</section>
+
+<main id="shop">
+    <h2>商品一覽</h2>
+
+    <div class="toolbar">
+        <input type="search" id="search" placeholder="搜尋商品">
+
+        <select id="category">
+            <option value="all">所有商品</option>
+            <option value="生活用品">生活用品</option>
+            <option value="服飾配件">服飾配件</option>
+            <option value="3C配件">3C 配件</option>
+        </select>
+
+        <select id="sort">
+            <option value="default">預設排序</option>
+            <option value="low">價格由低到高</option>
+            <option value="high">價格由高到低</option>
+        </select>
+    </div>
+
+    <div id="productList" class="product-grid"></div>
+</main>
+
+<div id="overlay"></div>
+
+<aside id="cartPanel">
+    <div class="cart-header">
+        <h2>我的購物車</h2>
+        <button id="closeCart">✕</button>
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-footer">
+        <p>商品總額：NT$ <span id="total">0</span></p>
+        <button id="checkout">前往結帳</button>
+    </div>
+</aside>
+
+<footer>
+    © 2026 DAILY STORE
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
